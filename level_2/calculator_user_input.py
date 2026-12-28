@@ -64,3 +64,22 @@ print("product 3: #", product3)
 print("--------------------------------")
 print("total: #", total)
 
+
+
+#calculating electric bill
+print("=========elecric bill calculator==========")
+
+customer_name = input("enter customer name: ")
+
+units = float(input("enter electric unit consumed"))
+
+tariff = 100
+
+bill = units * tariff
+
+print("\n======= eletricity bill ===========")
+
+print("customer:", customer_name)
+print("units consumed:", units)
+print("cost per unit: #", tariff)
+print("total eletricity bill:#", bill)
