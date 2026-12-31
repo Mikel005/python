@@ -12,3 +12,10 @@ print(students[1])
 print(students[2])
 print(students[3])
 print(students[4])
+
+
+#you can also use nagetive index
+students = ["Michael", "John", "David", "James", "Peter"]
+
+print(students[-1])
+print(students[-2])
